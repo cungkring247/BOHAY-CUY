@@ -1,0 +1,47 @@
+body{
+  background-color: white;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui;
+}
+
+h1{
+  color: black;
+  position: center;
+  font-family: 'arial', sans-serif;
+  font-size: 15px;
+  display: flex;
+  gap: 5px;
+}
+
+h2{
+  color: black;
+  font-family: 'arial', sans-serif;
+  font-size: 15px;
+  display: flex;
+  gap: 5px;
+}
+
+.enter-button{
+  background-color: aqua;
+  font-family: 'Arial', sans-serif;
+  color: white;
+  font-weight: bold;
+  width: 200px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 16px;
+  text-align: center;
+  display: block;
+  margin: 20px auto;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.enter-button:hover {
+  transform: scale(1.05);
+  background-color: #00ced1;
+  transition: 0.3s;
+}
