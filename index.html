@@ -1,54 +1,61 @@
 <!DOCTYPE html>
+<html lang="id">
 
-<html>
 <head>
-  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
-  <link rel="stylesheet" href="styles/style.css"/>
-  <title>Hello, World!</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SANGAT BOHAY</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-      <div class="center">
-  <img src="logo.png" class="image">
-</div>
 
-<style>
-.center {
-  text-align: center;   
-  margin-top: 20px;
-}
+    <div id="loading">
+        <div class="loader"></div>
+    </div>
 
-.image {
-  width: 180px;
-  height: auto;
-  border: 3px solid #000;  
-  border-radius: 10px; 
-  padding: 5px;              
-}
-</style>
-  <div class="center">
-  <h1>
-    INTRODUCTION
-  </h1>
-  </div> 
-  <div class="box">
-     <h2>
-    LOREM IPSUM <br>
-    WEB INI UNTUK ORANG YANG INGIN MALAS NGODING <br>
-    STOP NGODING DAN RAJIN RAJIN LAH SCROLL FESNUK       
-  </h2>    
-  </div>
-  <input id="username" name="username" type="text" maxlength="5" placeholder="masukan username" oninput="this.value = this.value.replace(/[^a-zA-Z]/g, '')">
-  
-  <br><br>
-  
-  <input type="checkbox" id="setuju">
-<label for="setuju">saya memastikan bahwa saya ingin malas ngoding dan fokus scroll fesnuk</label>
-  
-  <br><br>
-  
-  <button id="enter">masuk</button>
-  <a href="tes">
-  <a href="https://facebook.com/groups/programmerhandal/">
-      <button id="enter">GRUP FB</button>
+    <button id="themeToggle" class="theme-toggle">
+        <span id="themeIcon"></span>
+        <span id="themeText">Mode Gelap</span>
+    </button>
+ 
+    <div class="logo-center">
+        <img src="logo.png" class="logo-image" alt="Logo">
+    </div>
+
+    <div class="card">
+
+        <h1 class="title">INTRODUCTION</h1>
+
+        <p class="description">
+            LOREM IPSUM<br>
+            WEB INI UNTUK ORANG YANG INGIN MALAS NGODING,<br>
+            STOP NGODING DAN RAJIN RAJIN LAH SCROLL FESNUK
+        </p>
+
+        <input 
+            id="username" 
+            name="username" 
+            type="text" 
+            maxlength="5" 
+            placeholder="Masukkan username"
+            class="input-box"
+            oninput="this.value = this.value.replace(/[^a-zA-Z]/g, '')"
+        >
+
+        <label class="checkbox-row">
+            <input type="checkbox" id="setuju">
+            <span>klik aja</span>
+        </label>
+
+        <button id="btnMasuk" class="main-button">Masuk</button>
+
+        <a href="https://facebook.com/groups/programmerhandal/" class="link-button">GRUP FB</a>
+
+    </div>
+
+    <script src="java.js"></script>
+
 </body>
+
 </html>
